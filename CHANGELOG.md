@@ -3,6 +3,10 @@
 What changed in each release, newest first. The release workflow copies a version's section into
 its GitHub release notes, where line breaks show, so each entry is one line.
 
+## Unreleased
+
+- Built with Go 1.26.11, which fixes an HTTP advisory in the standard library (GO-2026-6859).
+
 ## 0.3.0 (2026-10-31)
 
 - The icon's lines are steadier and its brain a little larger, so it stays sharp at Dock and Finder sizes. The menu bar shows the same brain instead of a generic system symbol, and the sidebar mark matches.
