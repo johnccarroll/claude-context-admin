@@ -5,7 +5,7 @@ its GitHub release notes, where line breaks show, so each entry is one line.
 
 ## Unreleased
 
-- Built with Go 1.26.11, which fixes an HTTP advisory in the standard library (GO-2026-6859).
+- Built with Go 1.26.12, which fixes HTTP advisories in the standard library (GO-2026-6859, GO-2026-7049).
 
 ## 0.3.0 (2026-10-31)
 
